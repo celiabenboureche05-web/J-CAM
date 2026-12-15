@@ -1,3 +1,3 @@
 # J-CAM
 TP3 - GIT à plusieurs
-L'inté c'est trop cool
+on fait de l'UX pas du X
